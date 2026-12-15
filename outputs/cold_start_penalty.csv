@@ -1,0 +1,4 @@
+model,MAE_cold,MAE_warm,MAE_penalty_%,MedAPE_cold,MedAPE_warm
+baseline_median_rpm,140.99,140.5,0.35,3.46,3.43
+hgb_absolute,118.03,117.97,0.05,2.03,2.0
+hybrid_huber_hgb,103.26,102.41,0.83,1.92,1.89

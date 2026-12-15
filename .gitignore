@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+catboost_info/
+
+# Spotter assessment data - do not publish without permission
+data/
+
+# Local environments and secrets
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+
+# Generated experiment logs
+*.log

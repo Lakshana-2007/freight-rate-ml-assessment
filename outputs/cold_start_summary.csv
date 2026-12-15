@@ -1,0 +1,9 @@
+,,MAE,MAE,MedAPE_%,MedAPE_%,MAE_clean,MAE_clean,MAPE_%,MAPE_%
+,,mean,std,mean,std,mean,std,mean,std
+model,kind,,,,,,,,
+baseline_median_rpm,cold,140.99,15.14,3.46,0.15,89.87,8.5,6.28,0.45
+baseline_median_rpm,warm,140.5,15.17,3.43,0.14,89.37,8.53,6.25,0.45
+hgb_absolute,cold,118.03,20.06,2.03,0.28,66.73,16.7,4.98,0.62
+hgb_absolute,warm,117.97,21.5,2.0,0.28,66.7,18.44,4.97,0.67
+hybrid_huber_hgb,cold,103.26,17.18,1.92,0.4,51.7,11.45,4.48,0.62
+hybrid_huber_hgb,warm,102.41,17.09,1.89,0.4,50.83,11.59,4.44,0.6
